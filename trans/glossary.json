@@ -10232,7 +10232,7 @@
 },
 {
 "en": "Plate",
-"ja": "板金鎧",
+"ja": "皿",
 "keep": true,
 "cat": "item",
 "max_bytes": 25
@@ -11094,7 +11094,7 @@
 },
 {
 "en": "Scales",
-"ja": "鱗",
+"ja": "秤",
 "keep": false,
 "cat": "item",
 "max_bytes": 25

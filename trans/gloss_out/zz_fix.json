@@ -478,5 +478,15 @@
 "en": "The Royal Spire",
 "ja": "ロイヤル・スパイア",
 "keep": true
+},
+{
+"en": "Plate",
+"ja": "皿",
+"keep": true
+},
+{
+"en": "Scales",
+"ja": "秤",
+"keep": false
 }
 ]

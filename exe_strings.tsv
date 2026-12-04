@@ -875,5 +875,122 @@ va	sink	refs	english	japanese
 0x5d93b4	edx	1	http://www.phelios.com  PTK Game Library.	
 0x5d93e0	sprintf	1	screenshot%d.tga	
 0x5e03a8	0x4d0b00	1	.ogg	
-0x5fc140		2	Edit Party	パーティー編集
-0x5ff178	sprintf	3	Fort Avernum	アヴァーナム砦
+0x5fc140	slot20	2	Edit Party	パーティー編集
+0x5fc154	slot20	0	Mage Spell	魔術
+0x5fc168	slot20	0	Priest Spell	祈祷
+0x5fc17c	slot20	0	Battle Discipline	戦闘修練
+0x5fc190	slot20	0	Ask/Attack	話す/攻撃
+0x5fc1a4	slot20	0	Get Item	アイテム取得
+0x5fc1b8	slot20	0	Journal	日誌
+0x5fc1cc	slot20	0	Start Combat	戦闘開始
+0x5fc1e0	slot20	0	End Combat	戦闘終了
+0x5fc1f4	slot20	0	Quick Spell 1	クイック呪文1
+0x5fc208	slot20	0	Quick Spell 2	クイック呪文2
+0x5fc21c	slot20	0	Quick Spell 3	クイック呪文3
+0x5fc230	slot20	0	Quick Spell 4	クイック呪文4
+0x5fc244	slot20	0	Quick Use Item 1	クイック使用1
+0x5fc258	slot20	0	Quick Use Item 2	クイック使用2
+0x5fc26c	slot20	0	Quick Use Item 3	クイック使用3
+0x5fc280	slot20	0	Quick Use Item 4	クイック使用4
+0x5fc294	slot20	0	Save/Quit Window	セーブ/終了画面
+0x5fc2a8	slot20	0	Instructions	操作説明
+0x5fc2bc	slot20	0	World Map	世界地図
+0x5fc2d0	slot20	0	Inventory	持ち物
+0x5fc2e4	slot20	0	Switch Weapon	武器切り替え
+0x5fc2f8	slot20	0	Select Spell	呪文選択
+0x5fc30c	slot20	0	Quick Save	クイックセーブ
+0x5fc320	slot20	0	Quick Load	クイックロード
+0x5fc334	slot20	0	Wait	待機
+0x5fc348	slot20	0	Select Char 1	キャラ選択1
+0x5fc35c	slot20	0	Select Char 2	キャラ選択2
+0x5fc370	slot20	0	Select Char 3	キャラ選択3
+0x5fc384	slot20	0	Select Char 4	キャラ選択4
+0x5fc398	slot20	0	Use Object	オブジェクト使用
+0x5fc3ac	slot20	0	Train Character	キャラクター修練
+0x5ff178	slot30	3	Fort Avernum	アヴァーナム砦
+0x5ff196	slot30	0	Silvar	シルヴァー
+0x5ff1b4	slot30	0	Fort Duvno	ドゥヴノ砦
+0x5ff1d2	slot30	0	Cotra	コトラ
+0x5ff1f0	slot30	0	Crystal Cavern	水晶の洞窟
+0x5ff20e	slot30	0	Bandit Keep	山賊の砦
+0x5ff22c	slot30	0	Bat Cave	コウモリの洞窟
+0x5ff24a	slot30	0	Goblin Caves	ゴブリンの洞窟
+0x5ff268	slot30	0	Underground Fort	地下の砦
+0x5ff286	slot30	0	Formello	フォルメロ
+0x5ff2a4	slot30	0	Hidden Tower	隠された塔
+0x5ff2c2	slot30	0	Nephilim Fortress	ネフィリムの要塞
+0x5ff2e0	slot30	0	Alchemist's Hut	錬金術師の小屋
+0x5ff2fe	slot30	0	Ancient Crypt	古代の地下墓所
+0x5ff31c	slot30	0	Lair of Motrax	モトラックスの巣窟
+0x5ff33a	slot30	0	Old Battlefield	古戦場
+0x5ff358	slot30	0	Fort Draco	ドラコ砦
+0x5ff376	slot30	0	Spider Cave	蜘蛛の洞窟
+0x5ff394	slot30	0	Healer's Monastery	治癒の僧院
+0x5ff3b2	slot30	0	Lost Bahssikava	失われたバスシカヴァ
+0x5ff3d0	slot30	0	Aranea Lair	アラネアの巣窟
+0x5ff3ee	slot30	0	Hidden Aranea Lair	隠されたアラネアの巣窟
+0x5ff40c	slot30	0	Swamp City	沼地の町
+0x5ff42a	slot30	0	Fort Dranlon	ドランロン砦
+0x5ff448	slot30	0	Island Fort	島の砦
+0x5ff466	slot30	0	Fungus Patch	菌の群生地
+0x5ff484	slot30	0	Mertis	メルティス
+0x5ff4a2	slot30	0	Spiral Pit	螺旋の穴
+0x5ff4c0	slot30	0	Fungus Patch	菌の群生地
+0x5ff4de	slot30	0	Lair of Athron	アスロンの巣窟
+0x5ff4fc	slot30	0	Ogre Cave	オーガの洞窟
+0x5ff51a	slot30	0	Tower of Magi	魔術師の塔
+0x5ff538	slot30	0	Shattered Fortress	砕けた砦
+0x5ff556	slot30	0	Herb Patch	薬草の群生地
+0x5ff574	slot30	0	Almaria	アルマリア
+0x5ff592	slot30	0	Slith Temple	スリスの神殿
+0x5ff5b0	slot30	0	Collapsed Passage	崩れた通路
+0x5ff5ce	slot30	0	Mushroom Stand	キノコの群生地
+0x5ff5ec	slot30	0	Wishing Pool	願いの池
+0x5ff60a	slot30	0	The Castle	城
+0x5ff628	slot30	0	Gnass	グナス
+0x5ff646	slot30	0	Fort Emerald	エメラルド砦
+0x5ff664	slot30	0	Blosk	ブロスク
+0x5ff682	slot30	0	Silverlocke's Hut	シルヴァーロックの小屋
+0x5ff6a0	slot30	0	Patrick's Tower	パトリックの塔
+0x5ff6be	slot30	0	Fort Remote	リモート砦
+0x5ff6dc	slot30	0	Ruined City	廃墟の都市
+0x5ff6fa	slot30	0	Gremlin's Gold	グレムリンの金
+0x5ff718	slot30	0	Dharmon	ダーモン
+0x5ff736	slot30	0	Shaynee's Bazaar	シェイニーの市場
+0x5ff754	slot30	0	Ironworks	製鉄所
+0x5ff772	slot30	0	Fort Saffron	サフラン砦
+0x5ff790	slot30	0	Freehold of Kyass	キャスの自由領
+0x5ff7ae	slot30	0	Pyrog's Lair	パイロッグの巣窟
+0x5ff7cc	slot30	0	Herb Patch	薬草の群生地
+0x5ff7ea	slot30	0	Aimee's Tower	エイミーの塔
+0x5ff808	slot30	0	Slith Cavern	スリスの洞窟
+0x5ff826	slot30	0	Foul Cavern	穢れた洞窟
+0x5ff844	slot30	0	Great Portage	大運搬路
+0x5ff862	slot30	0	Slith Castle	スリスの城
+0x5ff880	slot30	0	Slith Fortification	スリスの防塁
+0x5ff89e	slot30	0	Gremlin Cave	グレムリンの洞窟
+0x5ff8bc	slot30	0	Crypt of Drath	ドラスの地下墓所
+0x5ff8da	slot30	0	Waterfall Warren	滝の巣窟
+0x5ff8f8	slot30	0	Stagnant Tunnels	淀んだトンネル
+0x5ff916	slot30	0	Strange Cave	奇妙な洞窟
+0x5ff934	slot30	0	Giant Castle	巨人の城
+0x5ff952	slot30	0	Ruined Bandit Lair	荒廃した山賊の巣窟
+0x5ff970	slot30	0	Bandit Lair	山賊の巣窟
+0x5ff98e	slot30	0	Fort Spire	スパイア砦
+0x5ff9ac	slot30	0	Spire	スパイア
+0x5ff9ca	slot30	0	Bargha	バルガ
+0x5ff9e8	slot30	0	Black Spire	黒の尖塔
+0x5ffa06	slot30	0	Tower of Barriers	障壁の塔
+0x5ffa24	slot30	0	Lair of Khoth	コースの巣窟
+0x5ffa42	slot30	0	Hidden Island Tower	隠された島の塔
+0x5ffa60	slot30	0	Pit of the Drake	ドレイクの穴
+0x5ffa7e	slot30	0	Tower of Sulfras	サルフラスの塔
+0x5ffa9c	slot30	0	Final Gauntlet	最後の難所
+0x5ffaba	slot30	0	Witch's Hut	魔女の小屋
+0x5ffad8	slot30	0	Erika's Tower	エリカの塔
+0x5ffaf6	slot30	0	Skarragath	スカラガス
+0x5ffb14	slot30	0	Prison of Grah-Hoth	グラー・ホスの牢獄
+0x5ffb32	slot30	0	Ruined Fort	荒れ果てた砦
+0x5ffb50	slot30	0	Blocked Passage	封鎖された通路
+0x5ffb6e	slot30	0	Isolated Hut	人里離れた小屋
+0x5ffb8c	slot30	0	Fortress of Grah-hoth	グラー・ホスの要塞

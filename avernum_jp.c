@@ -950,7 +950,7 @@ static void load_exe_strings(const char *dir)
     FILE *f;
     long size;
     char *buf, *line, *next;
-    int lineno = 0, ok = 0, skipped = 0;
+    int lineno = 0, ok = 0, skipped = 0, slotSize;
     IMAGE_DOS_HEADER *dos = (IMAGE_DOS_HEADER *)g_base;
     IMAGE_NT_HEADERS *nt = (IMAGE_NT_HEADERS *)(g_base + dos->e_lfanew);
     DWORD imageSize = nt->OptionalHeader.SizeOfImage;
@@ -998,12 +998,19 @@ static void load_exe_strings(const char *dir)
         unescape(col[4]);
         va = strtoul(col[0], NULL, 16);
         rva = va - 0x400000;
+        // "slotN": one entry of a table of fixed-size N-byte names in .data (keyboard
+        // commands, world map places). The code indexes the table from its start, so the
+        // entry is rewritten in place instead of redirecting pointers to it.
+        slotSize = strncmp(col[1], "slot", 4) == 0 ? atoi(col[1] + 4) : 0;
         if (g_forceScan || va < 0x400000 || rva >= imageSize || strcmp((char *)g_base + rva, col[3]) != 0)
         {
             // not at the Steam build's address: look for the same text elsewhere
             char *e;
             long refs = strtol(col[2], &e, 10);
-            rva = find_string_rva(col[3], (e != col[2] && refs > 0) ? (int)refs : -1, used, nUsed);
+            if (slotSize)
+                rva = find_string_rva(col[3], (e != col[2] && refs >= 0) ? (int)refs : -1, used, nUsed);
+            else
+                rva = find_string_rva(col[3], (e != col[2] && refs > 0) ? (int)refs : -1, used, nUsed);
             if (!rva)
             {
                 jp_log("exe_tsv line %d: English text not found in this exe (%s), skipped\n", lineno, col[0]);
@@ -1021,6 +1028,25 @@ static void load_exe_strings(const char *dir)
                 jp_log("exe_tsv line %d: characters not in EUC-JP were replaced with '?'\n", lineno);
             if (strstr(col[1], "float") && strlen(jp) > 39)
                 jp_log("exe_tsv line %d: floating text is %u bytes (max 39), it will not be shown\n", lineno, (unsigned)strlen(jp));
+            if (slotSize)
+            {
+                BYTE *slot = g_base + rva;
+                DWORD old;
+                if ((int)strlen(jp) >= slotSize)
+                {
+                    jp_log("exe_tsv line %d: %u bytes do not fit the %d-byte table entry, skipped\n", lineno, (unsigned)strlen(jp), slotSize);
+                    free(jp);
+                    skipped++;
+                    continue;
+                }
+                VirtualProtect(slot, slotSize, PAGE_READWRITE, &old);
+                memset(slot, 0, slotSize);
+                memcpy(slot, jp, strlen(jp));
+                VirtualProtect(slot, slotSize, old, &old);
+                free(jp);
+                ok++;
+                continue;
+            }
             if (is_positional(jp))
                 g_needPositional = 1;
             strmap_put((DWORD)(g_base + rva), (DWORD)jp);

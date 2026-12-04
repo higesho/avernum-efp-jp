@@ -70,7 +70,7 @@
   Slime スライム / Fungus 菌 / Worm 蠕虫 / Serpent 大蛇 / Wolf 狼 / Bear 熊 / Cow 牛 / Hatchling 幼体 / Lord 君主 / Queen 女王 / King 王
 - 武器: Sword 剣 / Broadsword ブロードソード / Dagger 短剣 / Knife ナイフ / Spear 槍 / Halberd ハルバード / Mace メイス / Axe 斧 /
   Hammer ハンマー / Staff 杖 / Wand ワンド / Rod ロッド / Bow 弓 / Arrows 矢 / Javelins 投げ槍 / Darts ダーツ / Razordisks 円月刃
-- 防具・装身具: Armor 鎧 / Chain Mail 鎖帷子 / Breastplate 胸当て / Plate 板金鎧 / Robes ローブ / Cloak 外套 / Shield 盾 /
+- 防具・装身具: Armor 鎧 / Chain Mail 鎖帷子 / Breastplate 胸当て / Plate 板金鎧（鎧の名の一部。単独の Plate は日用品の皿）/ Robes ローブ / Cloak 外套 / Shield 盾 /
   Buckler 小盾 / Helm 兜 / Cap 帽子 / Boots ブーツ / Gauntlets 籠手 / Gloves 手袋 / Belt ベルト / Ring 指輪 / Amulet 護符 /
   Necklace 首飾り / Bracelet 腕輪 / Band 腕輪 / Pendant ペンダント / Charm お守り
 - 場所・設備: portal 転移門 / pylon 転送柱 / Fort 砦 / Cave 洞窟 / Tunnel トンネル / Gate 門 / Tower 塔 / Castle 城 / Pit 穴 / Pub 酒場 / Inn 宿屋

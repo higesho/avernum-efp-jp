@@ -3,8 +3,8 @@
 
 // 配布版・試験版に共通のバージョン情報
 1 VERSIONINFO
-FILEVERSION 0,9,3,0
-PRODUCTVERSION 0,9,3,0
+FILEVERSION 0,9,4,0
+PRODUCTVERSION 0,9,4,0
 FILEOS 0x40004L
 FILETYPE VFT_DLL
 BEGIN
@@ -15,8 +15,8 @@ BEGIN
       VALUE "CompanyName", "higesho"
       VALUE "ProductName", "Avernum: Escape From the Pit 日本語化パッチ（非公式）"
       VALUE "FileDescription", "Avernum: Escape From the Pit 日本語化パッチ（非公式）"
-      VALUE "FileVersion", "0.9.3.0"
-      VALUE "ProductVersion", "0.9.3"
+      VALUE "FileVersion", "0.9.4.0"
+      VALUE "ProductVersion", "0.9.4"
       VALUE "InternalName", "AvernumEFP_JP"
       VALUE "OriginalFilename", "dsound.dll"
       VALUE "Comments", "https://higesho.github.io/avernum-efp-jp/"

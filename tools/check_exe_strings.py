@@ -7,6 +7,7 @@ Checks every row that has a Japanese translation:
     Reordering is allowed only with positional form %1$s %2$d ... (the DLL then
     hooks sprintf and uses _vsprintf_p).
   * floating text (sink "float") must be <= 39 bytes in EUC-JP.
+  * fixed-size table entries (sink "slotN", written in place) must be < N bytes.
   * every character must exist in EUC-JP.
   * leading/trailing spaces of concatenation fragments are reported if dropped.
 With GAME_DIR, the file is also copied there as avernum_jp_exe.tsv when no errors.
@@ -65,6 +66,9 @@ def main(argv):
                 errors.append(f'{where}: 書式指定子が英語と対応していません 英:{[k for _, k in se]} 訳:{sj}')
         elif [k for _, k in se] != [k for _, k in sj]:
             errors.append(f'{where}: 書式指定子が英語と一致しません 英:{[k for _, k in se]} 訳:{[k for _, k in sj]}')
+        m = re.match(r'slot(\d+)$', sink)
+        if m and len(euc) >= int(m.group(1)):
+            errors.append(f'{where}: 表の欄は {int(m.group(1)) - 1} バイトまでです（{len(euc)} バイト）')
         if 'float' in sink and len(euc) > 39:
             errors.append(f'{where}: 頭上テキストが {len(euc)}/39 バイトです（表示されません）')
         if en[:1] == ' ' and ja[:1] not in (' ', '　') or en[-1:] == ' ' and ja[-1:] not in (' ', '　'):
