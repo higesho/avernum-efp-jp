@@ -45,7 +45,7 @@ Spiderweb Software の RPG「Avernum: Escape From the Pit」（Steam 版）を�
 
 ## 配布 ZIP の作り方
 ```
-python -I tools/build_release.py <元のファイルのフォルダ> <日本語化したファイルのフォルダ> <出力先> v0.9.4 https://higesho.github.io/avernum-efp-jp/
+python -I tools/build_release.py <元のファイルのフォルダ> <日本語化したファイルのフォルダ> <出力先> v0.9.5 https://higesho.github.io/avernum-efp-jp/
 ```
 `tools/make_patch.py` が元のファイルとの差分（`avernum_jp/jp_patch.bin`）を作ります。文章は差分として翻訳部分だけを、
 画像は元の画像との差として持つため、ZIP 単体ではゲームの内容を取り出せません。
