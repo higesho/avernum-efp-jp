@@ -1729,7 +1729,7 @@
 },
 {
 "en": "Hrror of the Fang",
-"ja": "牙の恐怖",
+"ja": "牙のフロル",
 "keep": true,
 "cat": "creature/person/shop",
 "max_bytes": 19
@@ -2827,8 +2827,8 @@
 },
 {
 "en": "Scarlet",
-"ja": "緋色",
-"keep": false,
+"ja": "スカーレット",
+"keep": true,
 "cat": "term in text"
 },
 {
@@ -3749,8 +3749,8 @@
 },
 {
 "en": "Host",
-"ja": "ホスト",
-"keep": false,
+"ja": "軍勢",
+"keep": true,
 "cat": "term in text"
 },
 {
@@ -4282,7 +4282,7 @@
 },
 {
 "en": "Rampaging Infernal",
-"ja": "荒れ狂う業火",
+"ja": "荒れ狂う業火魔",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -5353,7 +5353,7 @@
 },
 {
 "en": "Banish Adze-Haakai.",
-"ja": "アッズ＝ハーカイの追放",
+"ja": "アッズ・ハーカイの追放",
 "keep": true,
 "cat": "quest title"
 },
@@ -5877,7 +5877,7 @@
 },
 {
 "en": "Brigand Tellamer",
-"ja": "盗賊テラマー",
+"ja": "山賊テラマー",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -7284,7 +7284,7 @@
 },
 {
 "en": "Drakeskin Bracers",
-"ja": "ドレイクの腕甲",
+"ja": "ドレイク皮の腕甲",
 "keep": true,
 "cat": "item",
 "max_bytes": 25
@@ -7998,7 +7998,7 @@
 },
 {
 "en": "Frenzied Infernal",
-"ja": "狂乱の眷属",
+"ja": "狂乱の業火魔",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -9886,7 +9886,7 @@
 },
 {
 "en": "Nepharim Prisoners.",
-"ja": "ネフィリムの囚人",
+"ja": "ネファリムの囚人",
 "keep": true,
 "cat": "quest title"
 },
@@ -10463,7 +10463,7 @@
 },
 {
 "en": "Pylon S",
-"ja": "尖塔柱",
+"ja": "転送柱",
 "keep": true,
 "cat": "object",
 "max_bytes": 19
@@ -11012,7 +11012,7 @@
 },
 {
 "en": "Runewarded Infernal",
-"ja": "ルーン守の業火",
+"ja": "ルーン守の業火魔",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -11833,7 +11833,7 @@
 },
 {
 "en": "Spectral Commander",
-"ja": "幻影の指揮官",
+"ja": "亡霊の指揮官",
 "keep": true,
 "cat": "creature/person",
 "max_bytes": 19
@@ -11861,7 +11861,7 @@
 },
 {
 "en": "Speed Burst",
-"ja": "疾走",
+"ja": "急加速",
 "keep": true,
 "cat": "ability",
 "max_bytes": 19
@@ -12427,7 +12427,7 @@
 },
 {
 "en": "The Five Brooches.",
-"ja": "五つの留め具",
+"ja": "五つのブローチ",
 "keep": true,
 "cat": "quest title"
 },
@@ -13137,7 +13137,7 @@
 },
 {
 "en": "Ward of Avernum",
-"ja": "アヴァーナムの守護",
+"ja": "アヴァーナムの衛士",
 "keep": true,
 "cat": "achievement"
 },

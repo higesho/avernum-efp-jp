@@ -56,7 +56,7 @@
 },
 {
 "en": "Hrror of the Fang",
-"ja": "牙の恐怖",
+"ja": "牙のフロル",
 "keep": true
 },
 {
@@ -488,5 +488,75 @@
 "en": "Scales",
 "ja": "秤",
 "keep": false
+},
+{
+"en": "Banish Adze-Haakai.",
+"ja": "アッズ・ハーカイの追放",
+"keep": true
+},
+{
+"en": "Brigand Tellamer",
+"ja": "山賊テラマー",
+"keep": true
+},
+{
+"en": "Drakeskin Bracers",
+"ja": "ドレイク皮の腕甲",
+"keep": true
+},
+{
+"en": "Frenzied Infernal",
+"ja": "狂乱の業火魔",
+"keep": true
+},
+{
+"en": "Host",
+"ja": "軍勢",
+"keep": true
+},
+{
+"en": "Nepharim Prisoners.",
+"ja": "ネファリムの囚人",
+"keep": true
+},
+{
+"en": "Pylon S",
+"ja": "転送柱",
+"keep": true
+},
+{
+"en": "Rampaging Infernal",
+"ja": "荒れ狂う業火魔",
+"keep": true
+},
+{
+"en": "Runewarded Infernal",
+"ja": "ルーン守の業火魔",
+"keep": true
+},
+{
+"en": "Scarlet",
+"ja": "スカーレット",
+"keep": true
+},
+{
+"en": "Spectral Commander",
+"ja": "亡霊の指揮官",
+"keep": true
+},
+{
+"en": "Speed Burst",
+"ja": "急加速",
+"keep": true
+},
+{
+"en": "The Five Brooches.",
+"ja": "五つのブローチ",
+"keep": true
+},
+{
+"en": "Ward of Avernum",
+"ja": "アヴァーナムの衛士",
+"keep": true
 }
 ]
